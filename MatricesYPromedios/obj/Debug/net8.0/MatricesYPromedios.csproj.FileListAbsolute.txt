@@ -1,0 +1,14 @@
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\bin\Debug\net8.0\MatricesYPromedios.exe
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\bin\Debug\net8.0\MatricesYPromedios.deps.json
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\bin\Debug\net8.0\MatricesYPromedios.runtimeconfig.json
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\bin\Debug\net8.0\MatricesYPromedios.dll
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\bin\Debug\net8.0\MatricesYPromedios.pdb
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\obj\Debug\net8.0\MatricesYPromedios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\obj\Debug\net8.0\MatricesYPromedios.AssemblyInfoInputs.cache
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\obj\Debug\net8.0\MatricesYPromedios.AssemblyInfo.cs
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\obj\Debug\net8.0\MatricesYPromedios.csproj.CoreCompileInputs.cache
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\obj\Debug\net8.0\MatricesYPromedios.dll
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\obj\Debug\net8.0\refint\MatricesYPromedios.dll
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\obj\Debug\net8.0\MatricesYPromedios.pdb
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\obj\Debug\net8.0\MatricesYPromedios.genruntimeconfig.cache
+C:\Users\kloke\source\repos\MatricesYPromedios\MatricesYPromedios\obj\Debug\net8.0\ref\MatricesYPromedios.dll
